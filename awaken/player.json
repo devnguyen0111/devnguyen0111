@@ -55,13 +55,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-11-26T00:57:20.129Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "boss-slayer",
-      "from": "0",
-      "to": "1",
-      "at": "2026-11-21T22:09:09.227Z"
     }
   ],
   "achievements": [
@@ -93,7 +86,7 @@
     {
       "id": "night-owl",
       "tier": 3,
-      "value": 47
+      "value": 46
     },
     {
       "id": "early-bird",
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 3,
@@ -385,7 +383,7 @@
       }
     ],
     "perfectDays": 1,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
     "questsDone": 12,
     "bosses": [
@@ -401,5 +399,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-11-28T00:29:13.964Z"
+  "syncedAt": "2026-11-28T22:43:43.848Z"
 }
