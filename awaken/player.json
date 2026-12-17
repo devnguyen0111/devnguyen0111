@@ -48,22 +48,7 @@
       "percentile": 0.7863688755764323
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "escape-artist",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-10T06:46:45.999Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-10T06:46:45.999Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -193,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-17",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-16",
         "cleared": 0,
@@ -494,5 +484,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-16T23:24:26.372Z"
+  "syncedAt": "2026-12-17T21:08:23.738Z"
 }
