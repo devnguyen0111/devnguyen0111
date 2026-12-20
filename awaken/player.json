@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 102
+      "value": 97
     },
     {
       "id": "daily-grinder",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-20",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-19",
         "cleared": 0,
@@ -494,5 +499,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-19T20:12:14.036Z"
+  "syncedAt": "2026-12-20T20:33:02.579Z"
 }
