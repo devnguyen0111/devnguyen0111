@@ -88,7 +88,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 33
+      "value": 32
     },
     {
       "id": "gate-opener",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 94
+      "value": 96
     },
     {
       "id": "daily-grinder",
@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 26
+      "value": 27
     },
     {
       "id": "boss-slayer",
@@ -168,7 +168,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 3
+      "value": 4
     },
     {
       "id": "collector",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 0,
@@ -472,23 +477,18 @@
         "date": "2026-10-15",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-14",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 3,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 26,
+    "questsDone": 27,
     "bosses": [
       "2026-11-30",
       "2026-11-23",
       "2026-11-16"
     ],
-    "escapes": 3,
+    "escapes": 4,
     "kinds": [
       "contribute",
       "weekend",
@@ -499,5 +499,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-27T21:23:25.825Z"
+  "syncedAt": "2026-12-29T01:00:07.290Z"
 }
