@@ -48,7 +48,15 @@
       "percentile": 0.7863688755764323
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "berserker",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-30T23:48:11.800Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -87,8 +95,8 @@
     },
     {
       "id": "weekend-warrior",
-      "tier": 2,
-      "value": 32
+      "tier": 1,
+      "value": 29
     },
     {
       "id": "gate-opener",
@@ -137,13 +145,13 @@
     },
     {
       "id": "berserker",
-      "tier": 0,
-      "value": 9
+      "tier": 1,
+      "value": 25
     },
     {
       "id": "diligent",
       "tier": 1,
-      "value": 96
+      "value": 97
     },
     {
       "id": "daily-grinder",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 28
+      "value": 30
     },
     {
       "id": "boss-slayer",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-29",
         "cleared": 1,
@@ -472,17 +485,12 @@
         "date": "2026-10-17",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-16",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 3,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 28,
+    "questsDone": 30,
     "bosses": [
       "2026-11-30",
       "2026-11-23",
@@ -499,5 +507,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-29T22:40:34.020Z"
+  "syncedAt": "2026-12-30T23:48:11.800Z"
 }
